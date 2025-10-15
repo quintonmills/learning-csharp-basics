@@ -1,0 +1,11 @@
+# .gitignore for C#
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.suo
+*.user
+*.cache
+.vs/
+packages/
