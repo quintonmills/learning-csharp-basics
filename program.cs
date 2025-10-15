@@ -1,9 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
-Console.WriteLine("Hello, World!");
+Console.WriteLine("Enter something");
 
-//declare a variable
-string myFriendsName;
-//assing a variable to the varible
-myFriendsName = "david";
-//use the variable
-System.Console.WriteLine(myFriendsName);
+//takes the user input and stores it
+string userInput = Console.ReadLine();
+Console.WriteLine("You entered " + userInput);
+Console.ReadLine();
